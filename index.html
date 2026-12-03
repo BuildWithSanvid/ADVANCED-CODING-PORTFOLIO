@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern developer portfolio showcasing projects, skills and ways to connect.">
+  <meta name="theme-color" content="#0b1020">
+  <title>CODING IS A HOBBY — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress-line" id="scrollProgress"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Home"><span class="brand-mark">&lt;/&gt;</span><span>CODING<span class="muted">.DEV</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> AVAILABLE FOR LEARNING & COLLABORATION</div>
+        <p class="mono intro">Hello, World! I'm</p>
+        <h1>Building ideas<br>into <span class="gradient-text">digital reality.</span></h1>
+        <p class="hero-text">A curious developer who enjoys experimenting with code, designing useful experiences and turning ambitious ideas into working projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta"><span><b>01</b> Curious mind</span><span><b>02</b> Builder mindset</span><span><b>03</b> Always learning</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative code editor illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-bar"><div class="dots"><i></i><i></i><i></i></div><span>developer.js</span><span>•••</span></div>
+          <div class="code-content">
+            <p><span class="ln">01</span><span class="purple">const</span> developer = {</p>
+            <p><span class="ln">02</span>&nbsp; name: <span class="green">'CODING'</span>,</p>
+            <p><span class="ln">03</span>&nbsp; passion: <span class="green">'Building'</span>,</p>
+            <p><span class="ln">04</span>&nbsp; skills: [<span class="green">'HTML'</span>,</p>
+            <p><span class="ln">05</span>&nbsp;&nbsp; <span class="green">'CSS'</span>, <span class="green">'JavaScript'</span>],</p>
+            <p><span class="ln">06</span>&nbsp; mindset: <span class="blue">Infinity</span></p>
+            <p><span class="ln">07</span>};</p>
+            <p class="cursor-line"><span class="ln">08</span><span class="purple">while</span> (learning) { <span class="blue">keepBuilding()</span>; }<span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-tag tag-top">✦ Creative thinking</div><div class="floating-tag tag-bottom">⌘ Clean code</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading"><p class="mono">01 / ABOUT</p><h2>Curiosity is my<br><span class="gradient-text">starting point.</span></h2></div>
+      <div class="about-content"><p class="large-copy">I believe every great project begins with a question: <em>“What if?”</em> I enjoy learning how technology works, testing ideas and improving my skills one project at a time.</p><p class="sub-copy">This portfolio brings together my experiments, web projects and current learning journey. The numbers below are editable examples—update them to reflect your real skills and progress.</p>
+      <div class="stats"><div><strong data-count="3">0</strong><span>Core web technologies</span></div><div><strong data-count="100">0</strong><span>Ideas to explore</span></div><div><strong data-count="1">0</strong><span>Step at a time</span></div></div></div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading"><p class="mono">02 / TOOLKIT</p><h2>Skills in <span class="gradient-text">progress.</span></h2><p class="section-desc">A snapshot of the technologies and creative tools I am exploring.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon orange">5</span><span class="mono">01</span></div><h3>HTML</h3><p>Semantic structure & accessible pages</p><div class="skill-track"><span data-width="85" style="--bar:#ff9b62"></span></div><div class="skill-foot"><span>Learning progress</span><b>85%</b></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon blue">✳</span><span class="mono">02</span></div><h3>CSS</h3><p>Layouts, responsive design & motion</p><div class="skill-track"><span data-width="62" style="--bar:#6e9bff"></span></div><div class="skill-foot"><span>Learning progress</span><b>62%</b></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon yellow">JS</span><span class="mono">03</span></div><h3>JavaScript</h3><p>Interactivity & programming logic</p><div class="skill-track"><span data-width="35" style="--bar:#f5d66c"></span></div><div class="skill-foot"><span>Learning progress</span><b>35%</b></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon pink">✦</span><span class="mono">04</span></div><h3>Creative tools</h3><p>Visual editing & digital creativity</p><div class="skill-track"><span data-width="78" style="--bar:#e78bca"></span></div><div class="skill-foot"><span>Learning progress</span><b>78%</b></div></article>
+      </div>
+      <p class="note">* Progress values are carried over from your original HTML and are illustrative, not verified proficiency scores.</p>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading"><p class="mono">03 / SELECTED WORK</p><h2>Small steps.<br><span class="gradient-text">Real experiments.</span></h2></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-art art-one"><div class="mini-browser"><div class="mini-top"><i></i><i></i><i></i></div><div class="mini-title">Hello, web.</div><div class="mini-lines"><i></i><i></i><i></i></div><div class="mini-pill">Explore ↗</div></div></div><div class="project-info"><div class="project-type">WEB DESIGN / 01</div><h3>Personal Web Experiments</h3><p>A collection of early HTML and CSS experiments, now brought together in a responsive portfolio experience.</p><div class="tags"><span>HTML</span><span>CSS</span><span>Responsive UI</span></div></div></article>
+        <article class="project-card"><div class="project-art art-two"><div class="hover-demo"><span>HOVER</span><b>↗</b></div></div><div class="project-info"><div class="project-type">INTERACTION / 02</div><h3>Hover Interaction Lab</h3><p>Exploring button states, transitions and micro-interactions.</p><div class="tags"><span>CSS</span><span>Animation</span></div></div></article>
+        <article class="project-card"><div class="project-art art-three"><div class="progress-demo"><div><b>85%</b><span>HTML</span></div><div><b>62%</b><span>CSS</span></div><div><b>35%</b><span>JS</span></div></div></div><div class="project-info"><div class="project-type">CSS VISUALS / 03</div><h3>Animated Skill Display</h3><p>Turning simple percentage indicators into animated, readable progress components.</p><div class="tags"><span>CSS</span><span>UI</span></div></div></article>
+      </div>
+      <p class="note">These project cards describe the concepts in your uploaded pages. Replace the descriptions and add live links when you publish each project.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-box"><div><p class="mono">04 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2><p class="section-desc">I’m always interested in learning, sharing ideas and collaborating on meaningful projects.</p></div><div class="contact-actions"><a class="button primary" href="mailto:hello@example.com">Send an email ↗</a><a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">Visit GitHub ↗</a><small>Replace hello@example.com with your email and add your GitHub profile link.</small></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>CODING<span class="muted">.DEV</span></span></a><span>Designed with curiosity. Built with code.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
